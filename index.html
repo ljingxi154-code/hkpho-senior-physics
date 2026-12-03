@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高級組物理 · 2017–2026 真題複習</title>
+<meta name="description" content="香港物理奧林匹克高級組 2017–2026 十年真題：93 道題目、完整解答、按年份與範疇篩選、公式速查與進度追蹤。">
+<meta name="theme-color" content="#2f4fd8">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232f4fd8'/%3E%3Ccircle cx='32' cy='32' r='7' fill='white'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='9' fill='none' stroke='white' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='9' fill='none' stroke='white' stroke-width='3' transform='rotate(60 32 32)'/%3E%3Cellipse cx='32' cy='32' rx='22' ry='9' fill='none' stroke='white' stroke-width='3' transform='rotate(120 32 32)'/%3E%3C/svg%3E">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#/overview" aria-label="回到總覽">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/>
+          <ellipse cx="12" cy="12" rx="9.4" ry="3.9"/>
+          <ellipse cx="12" cy="12" rx="9.4" ry="3.9" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="9.4" ry="3.9" transform="rotate(120 12 12)"/>
+        </svg>
+      </span>
+      <span class="brand__txt"><b>高級組物理</b><i>HKPhO · 2017—2026</i></span>
+    </a>
+    <nav class="nav" aria-label="主要導覽">
+      <a href="#/overview" data-view="overview">總覽</a>
+      <a href="#/bank" data-view="bank">題庫</a>
+      <a href="#/notes" data-view="notes">複習筆記</a>
+      <a href="#/progress" data-view="progress">進度</a>
+    </nav>
+    <div class="topbar__tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+        </svg>
+        <input id="search" type="search" placeholder="搜尋題目、關鍵字…" aria-label="搜尋題目" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <button class="iconbtn" id="theme" type="button" aria-label="切換深色模式" title="切換主題">☾</button>
+    </div>
+  </div>
+  <div class="progressline" aria-hidden="true"><i id="globalbar"></i></div>
+</header>
+
+<main id="main">
+  <section class="view" id="view-overview" aria-label="總覽"></section>
+
+  <section class="view" id="view-bank" aria-label="題庫">
+    <div class="bank">
+      <aside class="filters" id="filters" aria-label="篩選條件"></aside>
+      <div>
+        <div class="toolbar" id="toolbar"></div>
+        <div class="qlist" id="qlist"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-notes" aria-label="複習筆記">
+    <div class="notes" id="notes"></div>
+  </section>
+
+  <section class="view" id="view-progress" aria-label="學習進度">
+    <div class="progress-wrap" id="progress"></div>
+  </section>
+</main>
+
+<footer>
+  <b>高級組物理 2017–2026</b>
+  <span class="dot"></span>
+  <a href="solutions-2017-2026.pdf" download style="color:var(--accent)">下載完整解答 PDF ↓</a>
+  <span class="dot"></span>
+  <span>題目整理自歷年高級組試卷；解答為重新推導，僅供複習參考</span>
+  <span class="dot"></span>
+  <span>數學排版 KaTeX · 可離線使用</span>
+</footer>
+
+<div class="zoom" id="zoom" hidden role="dialog" aria-modal="true" aria-label="放大圖片">
+  <button type="button" aria-label="關閉">×</button>
+  <img alt="題目附圖放大">
+</div>
+
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
